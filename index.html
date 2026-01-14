@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Paronyme</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="responsiv.css" />
+</head>
+<body>
+
+<!-- NAV (fixo, não some) -->
+<header class="nav" id="siteNav">
+  <a href="#home" class="logo">PARONYME™</a>
+
+  <a class="nav-cta" href="#contact">START A PROJECT</a>
+
+  <button class="nav__toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="siteMenu">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<!-- OVERLAY MENU -->
+<nav class="menu" id="siteMenu" aria-hidden="true">
+  <div class="menu__inner">
+    <ul class="menu__list" role="menu">
+      <li><a role="menuitem" href="#work" data-close>Selected work</a></li>
+      <li><a role="menuitem" href="#services" data-close>Our services</a></li>
+      <li><a role="menuitem" href="#process" data-close>Process</a></li>
+      <li><a role="menuitem" href="#faq" data-close>FAQ</a></li>
+      <li><a role="menuitem" href="#contact" data-close>Contact</a></li>
+    </ul>
+
+    <div class="menu__footer">
+      <div class="menu__social">
+        <!-- ÍCONES CIRCULARES (igual referência) -->
+        <a class="social-btn" href="https://www.instagram.com/alagim_jagun" target="_blank" rel="noopener" aria-label="Instagram">
+          <img src="https://img.icons8.com/ios/50/ffffff/instagram-new.png" alt="">
+        </a>
+
+        <a class="social-btn" href="https://mail.google.com/mail/?view=cm&to=Allan-moraes2011@live.com" target="_blank" rel="noopener" aria-label="E-mail">
+          <img src="https://img.icons8.com/ios/50/ffffff/new-post.png" alt="">
+        </a>
+      </div>
+
+      <address class="menu__address">
+        <strong>Salvador</strong><br />
+        Rua X, 000<br />
+        Bahia, BR
+      </address>
+    </div>
+  </div>
+</nav>
+
+<main id="home">
+
+  <!-- HERO maior + slider com efeito 3D -->
+  <section class="hero-slider" id="heroSlider">
+    <div class="hero-slider__content">
+      <div class="hero-text">
+        <h1>DISCOVER YOUR<br>TRUE POTENTIAL</h1>
+        <p>
+          Book a call and discover the potential your brand isn’t showing yet.
+          We’ll create a free design preview that reveals how a more premium,
+          clear, and intentional website could elevate your business.
+        </p>
+        <a href="#contact" class="btn-start">START A PROJECT</a>
+      </div>
+
+      <div class="hero-laptop">
+        <div class="laptop-frame">
+          <!-- id="hero3d" + classes para o JS do 3D -->
+          <div class="laptop-screen hero-3d" id="hero3d">
+            <img class="slide is-active" src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1400&q=80" alt="Slide 1">
+            <img class="slide" src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?auto=format&fit=crop&w=1400&q=80" alt="Slide 2">
+            <img class="slide" src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1400&q=80" alt="Slide 3">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES (igual referência: imagem só aparece no hover) -->
+  <section class="choice" id="services">
+    <div class="choice__frame">
+      <div class="choice__top">
+        <div class="choice__label">SERVICES WE OFFER</div>
+        <p class="choice__desc">
+          Every project is unique, so we adapt to what you really need. Whether it’s design,
+          development, or both, we build a workflow that fits your timeline and objectives.
+        </p>
+      </div>
+
+      <div class="choice__list" role="list">
+        <a class="choice__item" href="#" role="listitem">
+          <span class="choice__text">
+            <span class="word">WEB</span>
+            <span class="inline-media" aria-hidden="true">
+              <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=80" alt="" />
+            </span>
+            <span class="word">DESIGN</span>
+          </span>
+        </a>
+
+        <a class="choice__item" href="#" role="listitem">
+          <span class="choice__text">
+            <span class="word">WEB</span>
+            <span class="inline-media" aria-hidden="true">
+              <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=700&q=80" alt="" />
+            </span>
+            <span class="word">DEVELOP</span>
+          </span>
+        </a>
+
+        <a class="choice__item" href="#" role="listitem">
+          <span class="choice__text">
+            <span class="word">OR</span>
+            <span class="inline-media" aria-hidden="true">
+              <img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?auto=format&fit=crop&w=700&q=80" alt="" />
+            </span>
+            <span class="word">BOTH</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS (igual seu) -->
+  <section class="process" id="process">
+    <div class="process__header">
+      <div class="process__header-inner">
+        <button class="step is-active" data-step="0"><span>01</span> Discovery</button>
+        <button class="step" data-step="1"><span>02</span> Design</button>
+        <button class="step" data-step="2"><span>03</span> Polish</button>
+      </div>
+    </div>
+
+    <div class="process__sticky">
+      <div class="process__stage">
+        <article class="card is-active">
+          <h2 class="card__title">Discovery & Research</h2>
+          <p class="card__body">
+            We begin by learning about your business, your audience, your goals,
+            and what you want to achieve.
+          </p>
+          <div class="card__num">01</div>
+        </article>
+
+        <article class="card">
+          <h2 class="card__title">Design & Develop</h2>
+          <p class="card__body">
+            Using everything gathered in the first step, we create a website
+            with clear messaging and smooth experiences.
+          </p>
+          <div class="card__num">02</div>
+        </article>
+
+        <article class="card">
+          <h2 class="card__title">Polish & Launch</h2>
+          <p class="card__body">
+            We refine, test and launch your website to ensure everything
+            performs perfectly.
+          </p>
+          <div class="card__num">03</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- HERO PHONE: 1 celular só, troca conforme scroll -->
+  <section
+    class="hero-phones"
+    id="heroPhones"
+    data-phones='[
+      "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1100&q=80",
+      "https://images.unsplash.com/photo-1522542550221-31fd19575a2d?auto=format&fit=crop&w=1100&q=80",
+      "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1100&q=80"
+    ]'
+  >
+    <div class="hero-phones__sticky">
+      <div class="monitor">
+        <div class="monitor__screen hero">
+          <div class="hero__copy">
+            <h1 class="hero__brand">PARONYME™</h1>
+            <p class="hero__text">
+              Your website should show off what makes you relevant. We mix strategy and design to build
+              a site that feels premium, tells your story clearly, and helps your brand stand apart.
+            </p>
+            <a class="hero__cta" href="#contact">START A PROJECT</a>
+          </div>
+
+          <div class="hero__phoneStage">
+            <div class="phone-mock" id="phoneMock">
+              <img id="phoneImg" src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1100&q=80" alt="Phone preview">
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq-section" id="faq">
+    <div class="faq-container">
+      <h2 class="faq-title">FREQUENT QUESTIONS</h2>
+
+      <div class="faq-item">
+        <button class="faq-question">01. Can I get an idea of how my site will look?<span>+</span></button>
+        <div class="faq-answer"><p>Yes, we provide a detailed design preview so you can visualize your site before development begins.</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">02. How long does it take?<span>+</span></button>
+        <div class="faq-answer"><p>Most projects take between 2–4 weeks depending on scope and revisions.</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">03. How much does it cost?<span>+</span></button>
+        <div class="faq-answer"><p>We tailor each project based on requirements, but most start around $1,500 for full design and development.</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">04. How reliable is communication?<span>+</span></button>
+        <div class="faq-answer"><p>We ensure transparent communication throughout the process via Slack, email, and scheduled updates.</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">05. Do you offer ongoing support?<span>+</span></button>
+        <div class="faq-answer"><p>Yes, we provide ongoing maintenance, content updates, and performance improvements as needed.</p></div>
+      </div>
+
+      <div class="faq-more">
+        <p><b>• MORE QUESTIONS?</b> <a href="#">EMAIL US</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="contact__wrap">
+      <div class="contact__card">
+        <h2 class="contact__title">FALE CONOSCO</h2>
+        <p class="contact__subtitle">Tell us what you need and we’ll reply with next steps.</p>
+
+        <form class="form" action="#" method="post">
+          <label class="field">
+            <span>Seu Nome</span>
+            <input type="text" name="name" placeholder="Seu nome" required>
+          </label>
+
+          <label class="field">
+            <span>E-mail para contato </span>
+            <input type="email" name="email" placeholder="seuemail@exemplo.com" required>
+          </label>
+
+          <label class="field">
+            <span>WhatsApp (com ddd)</span>
+            <input type="tel" name="whatsapp" placeholder="(00) 00000-0000" required>
+          </label>
+
+          <fieldset class="field field--check">
+            <legend>O que você precisa?</legend>
+
+            <label class="check"><input type="checkbox" name="need" value="Identidade Visual"><span>Identidade Visual</span></label>
+            <label class="check"><input type="checkbox" name="need" value="Criação de Nome"><span>Criação de Nome</span></label>
+            <label class="check"><input type="checkbox" name="need" value="Campanha de Lançamento"><span>Campanha de Lançamento</span></label>
+            <label class="check"><input type="checkbox" name="need" value="Gestão de Redes"><span>Gestão de Redes</span></label>
+            <label class="check"><input type="checkbox" name="need" value="Website"><span>Website</span></label>
+            <label class="check"><input type="checkbox" name="need" value="Outro"><span>Outro</span></label>
+          </fieldset>
+
+          <button class="form__btn" type="submit">Solicitar Orçamento</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER (seu) -->
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-left">
+      <p>
+        Like paronyms, brands may appear similar until identity creates separation.
+        Our work focuses on clarity, nuance, and the small differences that make brands unique.
+      </p>
+      <a href="#contact" class="footer-btn">START A PROJECT</a>
+      <h1 class="footer-logo">PARONYME<sup>™</sup></h1>
+    </div>
+
+    <div class="footer-right">
+      <h3>NAVIGATION</h3>
+      <ul class="footer-nav">
+        <li><span>01</span> Home</li>
+        <li><span>02</span> The problem we solve</li>
+        <li><span>03</span> Selected work</li>
+        <li><span>04</span> Testimonials</li>
+        <li><span>05</span> Our services</li>
+        <li><span>06</span> Process</li>
+        <li><span>07</span> FAQ</li>
+        <li><span>08</span> Contact</li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<!-- BOTÕES FLUTUANTES -->
+<a class="fab fab--top" id="fabTop" href="#home" aria-label="Voltar ao topo">↑</a>
+
+<!-- Troque o número abaixo (55DDDNUMERO) -->
+<a class="fab fab--wa" id="fabWa"
+   href="https://wa.me/5575999999999?text=Olá!%20Quero%20um%20orçamento."
+   target="_blank" rel="noopener"
+   aria-label="WhatsApp">
+  <img src="https://img.icons8.com/ios-filled/50/f2f2f2/whatsapp--v1.png" alt="">
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
